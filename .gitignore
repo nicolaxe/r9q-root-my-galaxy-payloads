@@ -1,0 +1,4 @@
+/build/
+/diagnostics/
+__pycache__/
+*.py[cod]
